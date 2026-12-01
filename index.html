@@ -48,6 +48,12 @@
         .app-link:hover {
             background-color: #0077ed;
         }
+        .app-links {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
         footer {
             margin-top: 60px;
             font-size: 0.85rem;
@@ -63,7 +69,10 @@
     <div class="card">
         <h3>Our Applications</h3>
         <p style="font-size: 0.95rem; margin-bottom: 15px;">Looking for our software privacy policies or customer support portals?</p>
-        <a href="/bwsMemKeeper" class="app-link">Visit bwsMemKeeper Support</a>
+        <div class="app-links">
+            <a href="/bwsMemKeeper/" class="app-link">Visit bwsMemKeeper Support</a>
+            <a href="/KeepName/" class="app-link">Visit KeepName Support</a>
+        </div>
     </div>
 
     <footer>
