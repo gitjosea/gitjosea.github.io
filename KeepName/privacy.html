@@ -167,7 +167,8 @@
             <p>The app lets you save people, which may include:</p>
             <ul>
                 <li>A name and a short memory hook</li>
-                <li>The place where you met, including a name, a short address, and coordinates if you pick a nearby place</li>
+                <li>Optional tags, such as Work or Book club</li>
+                <li>The place where you met, including a name, a short address, and coordinates if you pick a nearby place or add an address later</li>
                 <li>Later places where you saw them again</li>
                 <li>Photos you take or choose from your photo library</li>
                 <li>Optional restroom codes and optional notes you save for a place</li>
@@ -176,7 +177,7 @@
             <p>You enter this information yourself. It is stored so the app can show you the right name when you are back at that place.</p>
 
             <h2>Where your information is stored</h2>
-            <p><strong>On your device.</strong> Names, photos, places, and optional codes are stored on your device.</p>
+            <p><strong>On your device.</strong> Names, photos, places, tags, and optional codes are stored on your device.</p>
             <p><strong>In your iCloud account (Apple).</strong> If you are signed into iCloud, the app uses Apple's CloudKit to store that information in <strong>your own private iCloud database</strong>. This keeps it backed up and in sync across your devices. This data resides in your personal iCloud account, governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>. <strong>We have no access to your iCloud data and cannot read, retrieve, or share it.</strong> KeepName does not create an account of its own. If you are not signed into iCloud, or iCloud cannot be reached, the app stores your data on this device.</p>
             <p>We do not operate our own servers and never receive a copy of your names.</p>
 
@@ -185,13 +186,21 @@
             <ul>
                 <li>A nearby-place lookup takes a one-shot location reading on your device and searches nearby points of interest through Apple MapKit.</li>
                 <li>That search is sent to Apple Maps. <strong>Your names are not included.</strong></li>
+                <li>If you search for a street while adding an address, that street search is also sent to Apple Maps. Your names are not included.</li>
                 <li>If you pick a suggested place, the app may store the place name, a short address, and coordinates with that person, on your device and, if iCloud is available, in your private iCloud database.</li>
-                <li>You can type a place instead of using location.</li>
+                <li>You can type a place or address instead of using location.</li>
                 <li>We do not operate a place database, do not track your movements over time, and do not receive your location. MapKit search uses Apple's maps services under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</li>
             </ul>
 
-            <h2>Calendar</h2>
-            <p>Calendar access is optional. If you allow full calendar access, the app reads events on your device from today through tomorrow so it can list people you already saved at a place on those plans. Event titles, times, and locations stay on this device. The app does not create or change calendar events, and we do not receive your calendar.</p>
+            <h2>Microphone and speech recognition</h2>
+            <p>Microphone and speech recognition access are <strong>optional</strong>. If you tap Voice in Group Add, the app asks for both so it can hear the names you say and turn them into text.</p>
+            <ul>
+                <li>KeepName does not keep the recording.</li>
+                <li>When the device can do it, the names are turned into text on this device.</li>
+                <li>When it cannot, Apple processes the audio under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</li>
+                <li>We do not receive the recording or the names you said.</li>
+                <li>You can type the names instead of using Voice.</li>
+            </ul>
 
             <h2>Contacts</h2>
             <p>Contacts access is optional. If you choose Save to Contacts, the app asks for permission so it can open Apple's new-contact screen. That screen is filled in with the person's name, photo, memory hook, and the place and day you met. The contact is saved in your Contacts only if you tap Done. We do not receive your contacts, and KeepName does not copy your address book into the app.</p>
@@ -215,7 +224,7 @@
             <p>The app lets you export a backup file that you can save to Files or share yourself. You choose where the file goes. We do not host your backups.</p>
             <ul>
                 <li>You may <strong>protect the backup with a password</strong>. When you do, the file is encrypted on your device (AES-GCM with a key derived from your password). We never receive or store this password. If you lose it, the backup cannot be recovered.</li>
-                <li>A backup exported <strong>without</strong> a password does not include restroom codes. Anyone who obtains an unencrypted file can read the names and notes it does contain. Store and share it carefully.</li>
+                <li>A backup exported <strong>without</strong> a password does not include restroom codes. Anyone who obtains an unencrypted file can read the names, tags, and notes it does contain. Store and share it carefully.</li>
             </ul>
 
             <h2>App Lock (Face ID / Touch ID / passcode)</h2>
